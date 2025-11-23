@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "TradeDB",
+            "database": "${workspaceFolder:trade_project}/trade_cleaned.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
